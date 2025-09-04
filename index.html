@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mindthink</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div id="game-container" class="game-container"> 
+        <div class="header">
+            <h1>✨ Palabras Positivas ✨</h1>
+            <div class="score-board">
+                <div class="score-item">Puntos: <span id="score">0</span></div>
+                <div class="score-item">Movimientos: <span id="moves">30</span></div>
+                <div class="score-item">Nivel: <span id="level">1</span></div>
+            </div>
+        </div>
+        <div class="game-board" id="gameBoard"></div>
+        <div class="controls">
+            <button class="btn" id="newGame-btn">🎮 Nuevo Juego</button>
+            <button class="btn" id="hint-btn">💡 Pista</button>
+        </div>
+        <div class="message" id="message">¡Combina 3 o más palabras positivas para inspirarte!</div>
+    </div>
+    
+    <div class="screen hidden" id="end-screen">
+        <h1 id="final-message">Gracias por jugar</h1>
+        <p class="final-score">Puntos totales: <span id="final-score-display">0</span></p>
+        <button class="btn" id="restart-btn">Volver al menú</button>
+    </div>
+
+    <audio id="clickSound" src="click.wav" preload="auto"></audio>
+    <audio id="matchSound" src="match.wav" preload="auto"></audio>
+    <audio id="newGameSound" src="newgame.wav" preload="auto"></audio>
+    <audio id="gameOverSound" src="gameover.wav" preload="auto"></audio>
+    <audio id="bgMusic" src="musica_menu.wav" preload="auto" loop></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
